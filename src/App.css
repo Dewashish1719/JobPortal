@@ -1,0 +1,17 @@
+@import "tailwindcss";
+.navbar-overlay-column{
+    width: 16.66%;
+}
+.navbar-overlay-cell{
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+:root {
+    --primary-blue-dark: #101F41; /* Closely matches the background in the image */
+    --accent-blue-light: #2D9CDB; /* For the search button */
+    --text-white: #ffffff;
+    --input-bg-white: #ffffff;
+    --text-dark: #333333;
+    --border-color: #ced4da;
+    --padding-block: 80px;
+}
