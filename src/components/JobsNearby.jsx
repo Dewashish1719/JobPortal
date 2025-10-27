@@ -1,8 +1,8 @@
-import React from "react";
+import { Link } from "react-router-dom";
 import { FaLocationDot } from "react-icons/fa6";
 import { BsSuitcaseLg } from "react-icons/bs";
 import { HiOutlineInformationCircle } from "react-icons/hi";
-import { FiHeart, FiSend } from "react-icons/fi";
+import { FiHeart } from "react-icons/fi";
 
 const JobsNearby = () => {
   const jobData = [
@@ -40,7 +40,7 @@ const JobsNearby = () => {
         </div>
 
         <button className="mt-4 md:mt-0 text-blue-700 font-medium hover:underline">
-          see all jobs
+          <Link to="/jobs">see all jobs</Link>
         </button>
       </div>
 
